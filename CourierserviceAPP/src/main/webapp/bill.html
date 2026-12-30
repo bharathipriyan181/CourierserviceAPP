@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courier Service</title>
+</head>
+<body>
+
+    <h2>Courier Service - Parcel Booking</h2>
+
+    <form action="result.jsp" method="post">
+
+        <label>Parcel Type:</label><br>
+        <input type="text" name="item" required>
+        <br><br>
+
+        <label>Charge per Parcel (Rs.):</label><br>
+        <input type="number" name="price"
+               step="0.01" min="0" required>
+        <br><br>
+
+        <label>Number of Parcels:</label><br>
+        <input type="number" name="quantity"
+               min="1" required>
+        <br><br>
+
+        <input type="submit" value="Calculate Bill">
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courier Service Login</title>
+</head>
+<body>
+
+    <h2>Courier Service - Customer Login</h2>
+
+    <form action="save.jsp" method="post">
+
+        <label>Username:</label><br>
+        <input type="text" name="username" required>
+        <br><br>
+
+        <label>Preferred Delivery Type:</label><br>
+
+        <select name="deliveryType" required>
+            <option value="">Select Delivery Type</option>
+            <option value="Standard">Standard</option>
+            <option value="Express">Express</option>
+            <option value="Same Day">Same Day</option>
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Login">
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courier Service - Add Parcel</title>
+</head>
+<body>
+
+    <h2>Courier Service - Add Parcel</h2>
+
+    <form action="add.jsp" method="post">
+
+        <label>Sender Name:</label>
+        <input type="text" name="senderName" required>
+        <br><br>
+
+        <label>Destination:</label>
+        <input type="text" name="destination" required>
+        <br><br>
+
+        <label>Weight (kg):</label>
+        <input type="number" name="weight" step="0.01" min="0.01" required>
+        <br><br>
+
+        <label>Price (₹):</label>
+        <input type="number" name="price" step="0.01" min="0" required>
+        <br><br>
+
+        <input type="submit" value="Add Parcel">
+
+    </form>
+
+</body>
+</html>
